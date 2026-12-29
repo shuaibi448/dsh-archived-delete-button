@@ -1,4 +1,4 @@
-# Changelog
+# Changelog — dsh-archived-delete-button
 
 ## 1.0.0 — 2026-12-30
 

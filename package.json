@@ -1,7 +1,7 @@
 {
-  "name": "dsh-archived-purge",
+  "name": "dsh-archived-delete-button",
   "version": "1.0.0",
-  "description": "Adds a permanent delete action to archived DeepSeek Harness sessions and removes their local files, caches, and index rows.",
+  "description": "给已归档会话的「…」菜单加一行红色「彻底删除」，点一下清掉该会话的本地日志、投影缓存、工作区记录和搜索索引。",
   "license": "MIT",
   "author": "shuaibi448",
   "type": "module",
@@ -17,11 +17,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shuaibi448/dsh-archived-purge.git"
+    "url": "git+https://github.com/shuaibi448/dsh-archived-delete-button.git"
   },
-  "homepage": "https://github.com/shuaibi448/dsh-archived-purge#readme",
+  "homepage": "https://github.com/shuaibi448/dsh-archived-delete-button#readme",
   "bugs": {
-    "url": "https://github.com/shuaibi448/dsh-archived-purge/issues"
+    "url": "https://github.com/shuaibi448/dsh-archived-delete-button/issues"
   },
   "engines": {
     "dsh": "^0.4.0-rc.2"

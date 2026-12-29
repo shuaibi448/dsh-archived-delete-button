@@ -2,10 +2,10 @@ import { promises as fsp } from 'node:fs'
 import path from 'node:path'
 import os from 'node:os'
 
-export const name = 'dsh-archived-purge'
+export const name = 'dsh-archived-delete-button'
 export const inject = ['webServer', 'workspaceRegistry', 'sessionProjectionCache', 'sessions', 'agents']
 
-const ROUTE = '/dsh-archived-purge/purge'
+const ROUTE = '/dsh-archived-delete-button/purge'
 const ID_RE = /^session-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
 const SESSION_FILE_RE = /^session(?:\.v\d+)?\.jsonl\.zstd$/
 
@@ -138,7 +138,7 @@ async function reconcileSearchIndex(ctx) {
   if (!search || typeof search.search !== 'function') return false
   for (let attempt = 0; attempt < 20; attempt++) {
     const result = await search.search({
-      query: 'dsh-archived-purge-reconcile-7f3c9a',
+      query: 'dsh-archived-delete-button-reconcile-7f3c9a',
       scope: { kind: 'global' },
       limit: 1,
     })

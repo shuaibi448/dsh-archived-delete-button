@@ -1,9 +1,9 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-archived-purge',
+  id: 'dsh-archived-delete-button',
   factory(require) {
     const React = require('react')
     const h = React.createElement
-    const ENDPOINT = '/dsh-archived-purge/purge'
+    const ENDPOINT = '/dsh-archived-delete-button/purge'
     const ERROR_COLOR = 'var(--dsw-alias-state-error-primary)'
     const HOVER_BG = 'var(--dsw-alias-interactive-bg-hover-danger, rgba(194, 65, 58, 0.12))'
 
@@ -64,7 +64,7 @@ window.__ModuleLoader__.load({
       return h('button', {
         type: 'button',
         role: 'menuitem',
-        'data-dsh-archived-purge': '',
+        'data-dsh-archived-delete-button': '',
         disabled: busy,
         title: '永久删除这个已归档会话的本地数据',
         onClick,
@@ -101,7 +101,7 @@ window.__ModuleLoader__.load({
       apply(ctx) {
         ctx.slots.inject('sidebar.workspaces.session.menu.item', () => ctx.slots.register({
           name: 'sidebar.workspaces.session.menu.item',
-          id: 'dsh-archived-purge.delete',
+          id: 'dsh-archived-delete-button.delete',
           order: 700,
         }, PurgeItem))
       },
