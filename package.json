@@ -1,0 +1,56 @@
+{
+  "name": "dsh-archived-purge",
+  "version": "1.0.0",
+  "description": "Adds a permanent delete action to archived DeepSeek Harness sessions and removes their local files, caches, and index rows.",
+  "license": "MIT",
+  "author": "shuaibi448",
+  "type": "module",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "archive",
+    "purge",
+    "delete"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shuaibi448/dsh-archived-purge.git"
+  },
+  "homepage": "https://github.com/shuaibi448/dsh-archived-purge#readme",
+  "bugs": {
+    "url": "https://github.com/shuaibi448/dsh-archived-purge/issues"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-workspace"]
+    }
+  }
+}

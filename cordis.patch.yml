@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-archived-purge
+      name: 'dsh-archived-purge'

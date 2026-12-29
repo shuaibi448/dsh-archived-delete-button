@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permanent delete for archived sessions",
+    "description": "Adds a red Delete permanently row to the menu of archived sessions. Clicking it identifies the session automatically and removes its local log, projection cache and workspace records."
+  }
+}
